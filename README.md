@@ -25,9 +25,6 @@ cd epson-m105-aur
 makepkg -si
 ```
 
-Then add the printer through CUPS (for example at http://localhost:631) and
-pick the Epson M105 Series driver.
-
 ## License
 
 The driver is Epson's and is under Epson's own license. The package installs
